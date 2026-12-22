@@ -4,7 +4,7 @@ De micro:bit V2 heeft drumgeluiden die je kunt gebruiken. Deze zijn niet beschik
 
 Maak een drumritme en gebruik de knoppen om basnoten te spelen.
 
-\--- task ---
+--- task ---
 
 ### Bepaal het tempo!
 
@@ -16,9 +16,9 @@ Sleep vanuit het menu `Muziek`{:class='microbitmusic'} een `zet tempo op`{:class
 music.setTempo(120)
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Laat de drums klinken!
 
@@ -29,9 +29,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Drum loop
 
@@ -46,9 +46,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Als eerste, de bassdrum
 
@@ -66,9 +66,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Voeg een pauze toe
 
@@ -83,9 +83,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Sleep vanuit het menu `Muziek`{:class='microbitmusic'} een `1 beat`{:class='microbitmusic'} blok naar de positie `500`.
 
@@ -98,9 +98,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Een vierkwartsmaat
 
@@ -121,29 +121,29 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-\--- /task ---
+--- /task --- 
 
-\--- task ---
+--- task ---
 
 **Test**: Druk op het aanraaklogo en luister naar je beat.
 
-\--- /task ---
+--- /task --- 
 
-\--- task ---
+--- task ---
 
 Verander het geluid van de 2e en 4e drum van basdrum (kick drum) naar een snaar (snare drum).
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Test**: Druk op het aanraaklogo en luister naar je beat.
 
-\--- /task ---
+--- /task --- 
 
 ### Maak je eigen beat!
 
-\--- task ---
+--- task ---
 
 Experimenteer met verschillende pauzes en drumgeluiden.
 
@@ -174,17 +174,17 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Probeer**: Wijzig de waarde van het tempo.
 
 **Test**: Druk op het aanraaklogo en luister naar je beat.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Voeg wat bastonen toe
 
@@ -199,9 +199,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Sleep vanuit het menu `Muziek`{:class='microbitmusic'} twee `speel toon`{:class='microbitmusic'} blokken en plaats er één in elk `wanneer knop wordt ingedrukt`{:class='microbitinput'} blok.
 
@@ -216,15 +216,15 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Test**: Raak het logo aan om je drumloop af te spelen en druk op de A- en B-knop op de maat van de beat!
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Licht en beweging
 
@@ -244,8 +244,19 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-\--- /task ---
+--- /task --- 
 
 Deel je melodie met ons!
 
 [[[microbit-share]]]
+
+***
+Dit project werd vertaald door vrijwilligers:
+
+[name]
+
+[name]
+
+[name]
+
+Dankzij vrijwilligers kunnen we mensen over de hele wereld de kans geven om in hun eigen taal te leren. Jij kunt ons helpen meer mensen te bereiken door vrijwillig te starten met vertalen - meer informatie op [rpf.io/translate](https://rpf.io/translate).

@@ -1,6 +1,6 @@
 ## Afspelen en stoppen
 
-\--- task ---
+--- task ---
 
 ### Knop A
 
@@ -11,9 +11,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Een variabele toevoegen
 
@@ -23,9 +23,9 @@ Open het `Variabelen`{:class="microbitvariables"} menu en klik op **Maak een var
 
 Geef je nieuwe variabele de naam `afspelen`.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Aan het afspelen of niet aan het afspelen
 
@@ -37,11 +37,11 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
 Gebruik een `niet`{:class='microbitlogic'} blok om `afspelen` te wijzigen tussen waar en onwaar.
 
-\--- task ---
+--- task ---
 
 Sleep vanuit het menu `Logisch`{:class='microbitlogic'} een `niet`{:class='microbitlogic'} blok in de `0`.
 
@@ -51,9 +51,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Sleep vanuit het menu `Variabelen`{:class='microbitvariables'} het blok `afspelen`{:class='microbitvariables'} binnen het blok `niet`{:class='microbitlogic'}.
 
@@ -63,9 +63,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Speel de melodie af wanneer afspelen waar is
 
@@ -80,9 +80,9 @@ basic.forever(function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Plaats je melodie in het `als`{:class='microbitlogic'} blok.
 
@@ -96,9 +96,9 @@ basic.forever(function () {
 
 **Let op:** De melodie wordt afgespeeld omdat `waar` de standaardwaarde is.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Vanuit het `Variabelen`{:class='microbitvariables'} menu sleep je het `afspelen`{:class='microbitvariables'} blok in het `als`{:class='microbitlogic'} blok.
 
@@ -112,9 +112,9 @@ basic.forever(function () {
 
 De melodie wordt nu alleen afgespeeld als de variabele 'afspelen' door de knop op 'waar' is ingesteld.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Test**:
 
@@ -122,7 +122,7 @@ Druk op knop A om 'afspelen' op 'waar' te zetten (om de melodie te starten).
 
 Druk nogmaals op knop A om 'afspelen' op 'onwaar' te zetten (om de melodie te stoppen).
 
-\--- /task ---
+--- /task ---
 
 Deel je melodie met ons!
 
