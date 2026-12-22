@@ -118,9 +118,9 @@ De melodie wordt nu alleen afgespeeld als de variabele 'afspelen' door de knop o
 
 **Test**:
 
-Druk op knop A om 'afspelen' op 'waar' te zetten (om de melodie te starten).
+Druk op knop A om 'afspelen' op `waar` te zetten (om de melodie te starten).
 
-Druk nogmaals op knop A om 'afspelen' op 'onwaar' te zetten (om de melodie te stoppen).
+Druk nogmaals op knop A om 'afspelen' op `onwaar` te zetten (om de melodie te stoppen).
 
 --- /task ---
 
