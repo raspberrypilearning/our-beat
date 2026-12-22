@@ -4,16 +4,16 @@
 
 **DÉBRANCHÉ**: [Télécharger](resources/unplugged-sound-sequence.pdf){:target="_blank"} l'activité d'échauffement 'Séquence sonore'.
 
-\--- print-only ---
+--- print-only ---
 
 À FAIRE :
 ![ALT TEXT](images/IMAGE.png)
 
-\--- /print-only ---
+--- /print-only ---
 
-\--- no-print ---
+--- no-print ---
 
-\--- task ---
+--- task ---
 
 <div style="display: flex; flex-wrap: wrap">
 <div style="flex-basis: 200px; flex-grow: 1">
@@ -33,16 +33,17 @@ Clique à nouveau sur A pour arrêter.
 
 </div>
 
-\--- /task ---
+--- /task ---
 
-\--- /no-print ---
+--- /no-print ---
 
-## --- collapse ---
-
-## title: Utilisateurs micro:bit V1
+--- collapse ---
+---
+title: Utilisateurs micro:bit V1
+---
 
 La sortie haut-parleur est uniquement disponible sur le micro:bit V2. Tu devras connecter des écouteurs ou des haut-parleurs externes pour jouer un son sur le micro:bit V1. Tu pourras toujours jouer le son sur le simulateur.
 
 Voici un [guide pour connecter des écouteurs et des haut-parleurs avec le micro:bit V1](https://makecode.microbit.org/projects/hack-your-headphones/make){:target="_blank"}.
 
-\--- /collapse ---
+--- /collapse ---

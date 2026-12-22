@@ -5,7 +5,7 @@ Utilise la radio pour créer un groupe de musique micro:bit !
 Un micro:bit jouera la **mélodie**.
 L'autre micro:bit jouera la **basse**.
 
-\--- task ---
+--- task ---
 
 ## Configuration
 
@@ -13,9 +13,9 @@ Ouvre le menu `Variables`{:class='microbitvariables'} et clique sur **Créer une
 
 Nomme ta nouvelle variable 'instrument'.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Depuis le menu `Texte`{:class='microbittext'}, fais glisser un bloc de chaîne vide à l'intérieur du `0`.
 
@@ -24,9 +24,9 @@ instrument = ""
 joue = faux
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Ajoute ce code, qui permettra de :
 
@@ -42,9 +42,9 @@ music.setVolume(127)
 basic.showIcon(IconNames.Asleep)
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Appuyer sur 'A' pour la mélodie
 
@@ -60,16 +60,16 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Test** : appuie sur le bouton A pour commencer à jouer la mélodie.
 Le micro:bit affichera ‘M’.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Appuyer sur 'B' pour la basse
 
@@ -81,9 +81,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Recevoir le message des basses
 
@@ -103,9 +103,9 @@ radio.onReceivedString(function (receivedString) {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Jouer des instruments ensemble
 
@@ -122,9 +122,9 @@ basic.forever(function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### La basse se joint à la fête
 
@@ -148,18 +148,18 @@ radio.onReceivedString(function (receivedString) {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Test**
 
 - Appuie sur A pour démarrer la mélodie
 - Appue sur B pour commencer la basse sur un autre micro:bit
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 ### Pause et lecture à nouveau
 
@@ -176,16 +176,16 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 **Test** :
 
 - Secoue le micro:bit pour mettre la musique en pause et montrer un visage endormi
 - Secoue à nouveau pour démarrer
 
-\--- /task ---
+--- /task --- 
 
 Partage ta musique avec nous !
 
