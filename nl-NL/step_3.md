@@ -29,7 +29,7 @@ Geef je nieuwe variabele de naam `afspelen`.
 
 ### Aan het afspelen of niet aan het afspelen
 
-Sleep vanuit het menu `Variabelen` {:class='microbitvariables'} een `stel afspelen in op` {:class='microbitvariables'}-blok naar het `wanneer knop wordt ingedrukt`{:class='microbitinput'}-blok.
+Sleep vanuit het menu `Variabelen` {:class='microbitvariables'} een `stel afspelen in op`{:class='microbitvariables'}-blok naar het `wanneer knop wordt ingedrukt`{:class='microbitinput'}-blok.
 
 ```microbit
 input.onButtonPressed(Button.A, function () {
@@ -110,7 +110,7 @@ basic.forever(function () {
 })
 ```
 
-De melodie wordt nu alleen afgespeeld als de variabele 'afspelen' door de knop op 'waar' is ingesteld.
+De melodie wordt nu alleen afgespeeld als de variabele 'afspelen' door de knop op `waar` is ingesteld.
 
 --- /task ---
 
