@@ -21,7 +21,7 @@ Utilise une variable pour suivre si la mélodie est en train de jouer.
 
 Ouvre le menu `Variables`{:class='microbitvariables'} et clique sur **Créer une variable**.
 
-Nomme ta nouvelle variable 'joue'.
+Nomme ta nouvelle variable `joue`.
 
 --- /task ---
 

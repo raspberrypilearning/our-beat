@@ -11,7 +11,7 @@ L'autre micro:bit jouera la **basse**.
 
 Ouvre le menu `Variables`{:class='microbitvariables'} et clique sur **Créer une variable**.
 
-Nomme ta nouvelle variable 'instrument'.
+Nomme ta nouvelle variable `instrument`.
 
 --- /task ---
 
