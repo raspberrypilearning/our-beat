@@ -1,6 +1,6 @@
 ## Jouer et arrêter
 
---- task ---
+\--- task ---
 
 ### Bouton A
 
@@ -11,9 +11,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Ajouter une variable
 
@@ -23,9 +23,9 @@ Ouvre le menu `Variables`{:class='microbitvariables'} et clique sur **Créer une
 
 Nomme ta nouvelle variable `joue`.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Joue ou ne joue pas
 
@@ -37,11 +37,11 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
 Utilise un bloc `non`{:class='microbitlogic'} pour changer `joue` entre vrai et faux.
 
---- task ---
+\--- task ---
 
 Dans le menu `Logique`{:class='microbitlogic'}, fais glisser un bloc `non`{:class='microbitlogic'} à l'intérieur du bloc `0`.
 
@@ -51,9 +51,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Dans le menu `Variables`{:class='microbitvariables'}, fais glisser le bloc `joue`{:class='microbitvariables'} à l'intérieur du bloc `non`{:class='microbitlogic'}.
 
@@ -63,9 +63,9 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Jouer la mélodie lorsque joue est vrai
 
@@ -80,9 +80,9 @@ basic.forever(function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Place ta mélodie à l'intérieur du bloc `si`{:class='microbitlogic'}.
 
@@ -96,9 +96,9 @@ basic.forever(function () {
 
 **Remarque** : la mélodie sera jouée car `vrai` est la valeur par défaut.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Dans le menu `Variables`{:class='microbitvariables'}, fais glisser le bloc `joue`{:class='microbitvariables'} dans le bloc `si`{:class='microbitlogic'}.
 
@@ -112,9 +112,9 @@ basic.forever(function () {
 
 Maintenant, la mélodie ne sera jouée que si la variable 'joue' est définie à `vrai` par le bouton.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test** :
 
@@ -122,7 +122,7 @@ Appuie sur le bouton A pour définir 'joue' à `vrai` (démarrage de la mélodie
 
 Appuie à nouveau sur le bouton A pour définir 'joue' à `faux` (arrêter la mélodie).
 
---- /task ---
+\--- /task ---
 
 Partage ta musique avec nous !
 

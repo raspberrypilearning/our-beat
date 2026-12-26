@@ -4,7 +4,7 @@ Le micro:bit V2 possède des sons de batterie que tu peux utiliser. Ceux-ci ne s
 
 Crée un modèle de batterie et utilise des boutons pour jouer des notes de basse.
 
---- task ---
+\--- task ---
 
 ### Définir le tempo !
 
@@ -16,9 +16,9 @@ Dans le menu `Musique`{:class='microbitmusic'}, fais glisser un bloc `régler le
 music.setTempo(120)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Déclencher les batteries !
 
@@ -29,9 +29,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Boucle de batterie
 
@@ -46,9 +46,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### La grosse caisse en premier
 
@@ -66,9 +66,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Ajouter une pause
 
@@ -83,9 +83,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Dans le menu `Musique`{:class='microbitmusic'}, fais glisser un bloc `1 temps`{:class='microbitmusic'} et place-le dans le `500`.
 
@@ -98,9 +98,9 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Un rythme de quatre-quatre
 
@@ -121,29 +121,29 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
---- /task --- 
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test** : appuie sur le logo tactile et écoute ton rythme.
 
---- /task --- 
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Change le son de la 2ème et de la 4ème batterie, en remplaçant la grosse caisse par la caisse claire.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test** : appuie sur le logo tactile et écoute ton rythme.
 
---- /task --- 
+\--- /task ---
 
 ### Approprie-toi le rythme !
 
---- task ---
+\--- task ---
 
 Expérimente avec différentes pauses et sons de batterie.
 
@@ -174,17 +174,17 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Essaie** : change la valeur du tempo.
 
 **Test** : appuie sur le logo tactile et écoute ton rythme.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Ajouter quelques notes de basse
 
@@ -199,9 +199,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Dans le menu `Musique`{:class='microbitmusic'}, fais glisser deux blocs `jouer tonalité`{:class='microbitmusic'} et place-en un dans chaque bloc `lorsque le bouton`{:class='microbitinput'}.
 
@@ -216,15 +216,15 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test** : touche le logo pour jouer ta boucle de batterie et appuie sur les boutons A et B en rythme avec le beat !
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Lumière et mouvement
 
@@ -244,17 +244,8 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
---- /task --- 
+\--- /task ---
 
 Partage ta musique avec nous !
 
 [[[microbit-share]]]
-
-***
-Ce projet a été traduit par des bénévoles:
-
-Michel Arnols
-
-Jonathan Vannieuwkerke
-
-Grâce aux bénévoles, nous pouvons donner aux gens du monde entier la chance d'apprendre dans leur propre langue. Vous pouvez nous aider à atteindre plus de personnes en vous portant volontaire pour la traduction - plus d'informations sur [rpf.io/translate](https://rpf.io/translate).

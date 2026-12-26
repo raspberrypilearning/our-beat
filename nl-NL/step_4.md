@@ -5,7 +5,7 @@ Gebruik de radio om een micro:bit band te maken!
 Eén micro:bit speelt de **melodie** af.
 De andere micro:bit zal de **bas** spelen.
 
---- task ---
+\--- task ---
 
 ## Opzetten
 
@@ -13,9 +13,9 @@ Open het `Variabelen`{:class="microbitvariables"} menu en klik op **Maak een var
 
 Geef je nieuwe variabele de naam `instrument`.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Sleep vanuit het menu `Tekst`{:class='microbittext'} een leeg tekenreeksblok naar de `0`.
 
@@ -24,9 +24,9 @@ instrument = ""
 afspelen = false
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Voeg deze code toe, die het volgende zal doen:
 
@@ -42,9 +42,9 @@ music.setVolume(127)
 basic.showIcon(IconNames.Asleep)
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Druk op 'A' voor de melodie
 
@@ -60,16 +60,16 @@ input.onButtonPressed(Button.A, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test**: Druk op knop A om de melodie af te spelen.
 De micro:bit zal 'M' weergeven.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Druk op 'B' voor bas
 
@@ -81,9 +81,9 @@ input.onButtonPressed(Button.B, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Ontvang het bas-bericht
 
@@ -103,9 +103,9 @@ radio.onReceivedString(function (receivedString) {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Samen instrumenten bespelen
 
@@ -122,9 +122,9 @@ basic.forever(function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### De bas valt in
 
@@ -148,18 +148,18 @@ radio.onReceivedString(function (receivedString) {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test**
 
 - Druk op A om de melodie te starten
 - Druk op B om de bas op een andere micro:bit te starten
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 ### Pauzeer en speel opnieuw af
 
@@ -176,16 +176,16 @@ input.onGesture(Gesture.Shake, function () {
 })
 ```
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 **Test**:
 
 - Schud de micro:bit om de muziek te pauzeren en een slaperig gezichtje te tonen
 - Schud opnieuw om te beginnen
 
---- /task --- 
+\--- /task ---
 
 Deel je melodie met ons!
 
