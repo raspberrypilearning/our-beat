@@ -4,16 +4,16 @@
 
 **UNPLUGGED**: [Download](resources/unplugged-sound-sequence.pdf){:target="_blank"} de opwarmactiviteit 'Sound sequence' (voorlopig alleen in het Engels beschikbaar).
 
---- print-only ---
+\--- print-only ---
 
 TODO:
 ![ALT TEXT](images/IMAGE.png)
 
---- /print-only ---
+\--- /print-only ---
 
---- no-print ---
+\--- no-print ---
 
---- task ---
+\--- task ---
 
 <div style="display: flex; flex-wrap: wrap">
 <div style="flex-basis: 200px; flex-grow: 1">
@@ -33,17 +33,16 @@ Klik nogmaals op A om te stoppen.
 
 </div>
 
---- /task ---
+\--- /task ---
 
---- /no-print ---
+\--- /no-print ---
 
---- collapse ---
----
-title: micro:bit V1-gebruikers
----
+## --- collapse ---
+
+## title: micro:bit V1-gebruikers
 
 Luidspreker output is alleen beschikbaar op de micro:bit V2. Je moet een externe koptelefoon of speakers aansluiten om geluid af te spelen op de V1. Je kunt het geluid wel afspelen op de simulator.
 
 Hier is een [handleiding voor het aansluiten van hoofdtelefoons en luidsprekers op de micro:bit V1](https://makecode.microbit.org/projects/hack-your-headphones/make){:target="_blank"}.
 
---- /collapse ---
+\--- /collapse ---
